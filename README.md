@@ -8,7 +8,7 @@ Instalador del sistema para probarlo en casa: se instala en tu laptop y, mientra
 
 ## 1. Descarga
 
-En la lista de archivos de arriba, abre **`CenitMentoring-Instalador-0.9.1.exe`** (69 MB) y pulsa el botón de **descargar** (flecha hacia abajo, a la derecha).
+En la lista de archivos de arriba, abre **`CenitMentoring-Instalador-0.9.1.exe`** (77 MB) y pulsa el botón de **descargar** (flecha hacia abajo, a la derecha).
 
 Requisitos: Windows 10 u 11 de 64 bits. No hace falta instalar nada más.
 
@@ -25,6 +25,8 @@ Haz doble clic en **Cenit Mentoring** (escritorio o menú Inicio). Se abre una v
 
 - Después se abre el navegador solo, en `http://localhost:5080`.
 - **Ya viene con tus datos** (mentorados, chats, tareas, CRM): entra con tu cuenta de siempre.
+- **Incluye el contenido de Cenit:** cuatro cursos (Liderazgo que inspira, Productividad y servicio, Imagen y comunicación, Bienestar y perspectiva) con slides, documentos y mini podcast, ya asignados a tus mentorados activos.
+- **Si ya tenías instalada la versión anterior:** instala esta encima. Se conserva todo lo que hayas capturado y se agregan los cursos de Cenit la primera vez que lo abras.
 
 ## 4. Entra desde el celular o la tableta
 
